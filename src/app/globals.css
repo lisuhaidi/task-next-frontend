@@ -1,0 +1,30 @@
+/* Syntax Tailwind v4: Cukup satu baris ini saja */
+@import "tailwindcss";
+
+/* Custom background kita */
+:root {
+  --background: #f3f4f6;
+  --foreground: #171717;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+
+/* Animasi Custom untuk Popup */
+@keyframes slideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px); /* Cuma geser ke atas sedikit */
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);     /* Kembali ke posisi normal */
+  }
+}
+
+.animate-fade-in-down {
+  animation: slideDown 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards; /* Animasi lebih smooth */
+}
